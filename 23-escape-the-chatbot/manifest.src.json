@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Escape the Chatbot — get to a human",
+  "version": "0.1.0",
+  "description": "Drafts what to say to a support bot to reach a person, from statements you're entitled to make. You send it; it never types.",
+  "minimum_chrome_version": "138",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "optional_host_permissions": [
+    "https://api.anthropic.com/*"
+  ],
+  "background": {
+    "service_worker": "src/sw/sw.js",
+    "type": "module"
+  },
+  "options_page": "src/options/options.html",
+  "action": {
+    "default_popup": "src/popup/popup.html"
+  },
+  "commands": {
+    "draft": {
+      "suggested_key": {
+        "default": "Alt+Shift+H"
+      },
+      "description": "Draft my next message"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}

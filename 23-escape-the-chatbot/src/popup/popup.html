@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Escape the Chatbot</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <h1>Get to a human</h1>
+
+  <label for="problem">What's actually wrong?</label>
+  <textarea id="problem" rows="3" placeholder="Refund for order 4471 was approved on the 12th and hasn't arrived."></textarea>
+  <button id="draft" type="button">Draft my message</button>
+
+  <section aria-labelledby="h-draft">
+    <h2 id="h-draft">Your message</h2>
+    <textarea id="out" rows="6"></textarea>
+    <!-- The only handoff. There is no "send it for me", and there won't be — it would
+         change the legal posture of the entire product. -->
+    <button id="copy" type="button">Copy</button>
+    <p class="note">You send it. This extension never types, clicks, or submits
+       anything on a page.</p>
+  </section>
+
+  <section aria-labelledby="h-rights">
+    <h2 id="h-rights">What you're entitled to</h2>
+    <ul id="rights"></ul>
+  </section>
+
+  <section aria-labelledby="h-ladder">
+    <h2 id="h-ladder">If this doesn't work</h2>
+    <ol id="ladder"></ol>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

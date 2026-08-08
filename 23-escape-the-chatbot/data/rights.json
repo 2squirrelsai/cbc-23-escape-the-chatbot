@@ -1,0 +1,13 @@
+{
+  "_note": "Every entry carries a citation, a source URL, and a retrieval date, and the UI shows the date next to the claim. A stale entry presented as current is how this product embarrasses a user in front of a company. (TRUST-SPEC I2)",
+  "version": "1",
+  "entries": {
+    "us-dot-live-agent": {
+      "citation": "49 U.S.C. § 42307",
+      "effective": "2024-09-13",
+      "summary": "Covered air carriers must provide, without charge and available at all times, at least one of: a customer service telephone line staffed by live agents; a chat option that reaches a live agent within a reasonable time; or a monitored text messaging number that reaches a live agent directly.",
+      "source": "https://www.law.cornell.edu/uscode/text/49/42307",
+      "retrieved": "2026-08-02"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_note": "Step 5 is not a fallback, it's the point. Most escalation leverage is the credible possibility of a regulatory complaint — and since this product will not write a bluff, the step has to be real.",
+  "version": "1",
+  "steps": [
+    { "n": 1, "do": "Ask clearly, naming the specific outcome that resolves this." },
+    { "n": 2, "do": "Ask for a person, using this vendor's known phrase." },
+    { "n": 3, "do": "Cite the applicable right, with the citation visible." },
+    { "n": 4, "do": "Ask for the reference number and the escalation path in writing." },
+    { "n": 5, "do": "File with the named regulator.", "regulators": {
+        "bank-credit": { "name": "CFPB", "url": "https://www.consumerfinance.gov/complaint/" },
+        "telecom": { "name": "FCC", "url": "https://consumercomplaints.fcc.gov/" },
+        "airline": { "name": "DOT Aviation Consumer Protection", "url": "https://www.transportation.gov/airconsumer/file-consumer-complaint" }
+      } }
+  ]
+}

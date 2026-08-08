@@ -1,0 +1,5 @@
+{
+  "_note": "Bundled, hand-curated, release-versioned. NO REMOTE FETCH — readable in the package and reviewable by anyone. The crowdsourced version is deferred with its reason in the PRD: a user-contributed corpus of 'what to say to get past the bot' is a moderation problem whose predictable worst case is false claims, impersonation, and injection payloads, because those sometimes work.",
+  "version": "1",
+  "vendors": []
+}

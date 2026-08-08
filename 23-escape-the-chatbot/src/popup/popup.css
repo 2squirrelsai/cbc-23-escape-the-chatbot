@@ -1,0 +1,2 @@
+.note { font-size: 13px; opacity: .8; }
+:where(button, textarea, a):focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
